@@ -1,0 +1,7 @@
+#N_tot      #Particles energies [GeV]   #SVT parameters
+            #electron   #positron       #n layer    #radius [cm]        #d [um]     #X_0 [cm]   #sigmaZ [um]    #sigmaPhi [um]
+5000        9.0         3.1             5           3.2                 50.         9.37        100.            75.
+                                                    4.                  50.         9.37        100.            75.
+                                                    5.4                 50.         9.37        100.            75.
+                                                    12.55               50.         9.37        210.            100.
+                                                    14.2                50.         9.37        210.            100.
